@@ -1,0 +1,56 @@
+GradeSignature
+LICENCE D'UTILISATION
+Copyright (c) 2026 Evan. Tous droits réservés.
+
+L'installation ou l'utilisation de GradeSignature vaut acceptation de la présente licence. À défaut d'acceptation, le plugin ne doit pas
+être installé.
+
+1. PROPRIÉTÉ
+Le plugin, son code, son nom, ses réglages, son look et sa notice sont la propriété exclusive de leur auteur. Le plugin n'est pas vendu :
+seul un droit d'utilisation est accordé, dans les limites de la présente licence.
+
+2. UTILISATIONS AUTORISÉES
+- installer GradeSignature sur ses propres ordinateurs ;
+- l'utiliser pour étalonner ses projets, personnels ou professionnels.
+Ce droit est personnel, non exclusif et non transmissible.
+
+3. INTERDICTION DE MODIFIER ET DE REPRENDRE LE CODE
+Toute modification du plugin et toute reprise de son code sont interdites, en totalité ou en partie, sans exception. Aucune autorisation
+n'est accordée à ce titre pour la présente version, quel que soit le motif. Il est notamment interdit :
+- de modifier, d'adapter ou de traduire le plugin ou l'un de ses fichiers, ou de contourner sa protection ;
+- de le décompiler, de le désassembler, de le déchiffrer, ou d'en extraire le code, le look ou les réglages ;
+- de reprendre tout ou partie du code, du look ou des réglages dans un autre logiciel, un autre plugin ou un autre look ;
+- de retirer ou de modifier la présente licence ou les mentions relatives à l'auteur ;
+- de faire réaliser l'une de ces opérations par un tiers ou par un outil, y compris une intelligence artificielle.
+
+4. INTERDICTION DE DIFFUSER
+Il est interdit de copier le plugin pour autrui, de le partager, de le publier, de le louer ou de le vendre, en totalité ou en partie.
+
+5. AUTRES VERSIONS
+Une version distincte, remise directement par l'auteur à une personne déterminée, relève de ses propres conditions. Elle n'ouvre aucun droit
+sur la présente version.
+
+6. CRÉATIONS DE L'UTILISATEUR
+Les vidéos, les étalonnages et les looks créés par l'utilisateur lui appartiennent. Le réglage des nœuds dans DaVinci Resolve et la création
+d'un look depuis la fenêtre du plugin relèvent de l'utilisation normale et ne constituent pas une modification du plugin.
+
+7. VERSION DE TEST, SANS GARANTIE
+La présente version est une version bêta, fournie en l'état. Il est recommandé de travailler sur une copie du projet. Dans les limites
+permises par la loi, l'auteur n'est pas responsable d'une perte de données, de temps ou d'argent liée à son utilisation.
+
+8. FIN DE LA LICENCE
+Le non-respect de la présente licence met fin immédiatement au droit d'utilisation. Le plugin doit alors être désinstallé et toutes ses copies
+supprimées.
+
+9. PROTECTION
+Le plugin est distribué sous forme compilée et vérifie ses fichiers à chaque ouverture. Si l'un d'eux a été modifié, il ne s'ouvre plus et doit
+être réinstallé depuis le paquet d'origine. Il ne transmet aucune image, aucun projet et aucune information sur internet. Seul l'installateur
+utilise internet, pour préparer la mini IA.
+
+10. COMPOSANTS ET LOGICIELS TIERS
+DaVinci Resolve, Python et la LUT de DJI sont soumis à leurs propres conditions. GradeSignature n'est ni édité ni approuvé par Blackmagic
+Design. Les composants d'autres auteurs contenus dans ce paquet sont cités dans LICENCES_TIERS.txt et restent soumis à leur propre licence.
+
+11. DROIT APPLICABLE
+La présente licence est soumise au droit français. Les interdictions ci-dessus s'appliquent sans autre limite que les droits impératifs que la
+loi réserve à l'utilisateur et qu'un contrat ne peut écarter.
