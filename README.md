@@ -2,14 +2,14 @@
 
 Plugin d'étalonnage pour **DaVinci Resolve Studio 21.1** : correction automatique d'un plan, puis look de cinéma « Signature ». Chaque réglage reste modifiable dans les nœuds de Resolve.
 
-## Téléchargement
+## Version à télécharger : Beta 0.35.0
 
-| Système | Dernière version |
-|---|---|
-| Mac | [GradeSignature_Mac.zip](https://github.com/OttEvan/GradeSignature/releases/latest/download/GradeSignature_Mac.zip) |
-| Windows (jamais testé sur un PC) | [GradeSignature_Windows.zip](https://github.com/OttEvan/GradeSignature/releases/latest/download/GradeSignature_Windows.zip) |
+| Système | Téléchargement | État |
+|---|---|---|
+| **Mac** | [**GradeSignature 0.35.0 pour Mac**](https://github.com/OttEvan/GradeSignature/releases/latest/download/GradeSignature_Mac.zip) | Bêta |
+| **Windows** | [**GradeSignature 0.35.0 pour Windows**](https://github.com/OttEvan/GradeSignature/releases/latest/download/GradeSignature_Windows.zip) | Bêta, testée sur un PC mais pas encore stable |
 
-Ces liens donnent toujours la version la plus récente. Les nouveautés sont décrites dans les [versions publiées](https://github.com/OttEvan/GradeSignature/releases).
+Publiée le 29 décembre 2026. La version installée est affichée dans le titre de la fenêtre du plugin. Les nouveautés sont décrites dans les [versions publiées](https://github.com/OttEvan/GradeSignature/releases).
 
 ## Installation
 
