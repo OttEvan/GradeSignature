@@ -44,8 +44,8 @@ supprimées.
 
 9. PROTECTION
 Le plugin est distribué sous forme compilée et vérifie ses fichiers à chaque ouverture. Si l'un d'eux a été modifié, il ne s'ouvre plus et doit
-être réinstallé depuis le paquet d'origine. Il ne transmet aucune image, aucun projet et aucune information sur internet. Seul l'installateur
-utilise internet, pour préparer la mini IA.
+être réinstallé depuis le paquet d'origine. Il ne transmet aucune image, aucun projet et aucune information sur internet. L'installateur
+utilise internet pour préparer la mini IA et pour télécharger chez DJI la conversion du D-Log M ; si elle manque, le plugin la télécharge lui-même.
 
 10. COMPOSANTS ET LOGICIELS TIERS
 DaVinci Resolve, Python et la LUT de DJI sont soumis à leurs propres conditions. GradeSignature n'est ni édité ni approuvé par Blackmagic
